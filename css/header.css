@@ -1,29 +1,29 @@
 header {
   padding: 30px 0;
 }
-.logo img {
+.header__logo img {
   border-radius: 50%;
 }
-.links {
+.header__links {
   display: flex;
   gap: 30px;
 }
-.links a {
+.header__links a {
   font-weight: 500;
   font-size: 20px;
   line-height: 100%;
   text-decoration: none;
   color: black;
 }
-.links a:hover {
+.header__links a:hover {
   color: #ff6464;
   transform: translateY(-6px);
   transition: 0.3s;
 }
-.bars {
+.js-menu-toggle {
   display: none;
 }
-.RestNav {
+.js-mobile-nav {
   width: 100px;
   height: 100px;
   background: white;
@@ -39,11 +39,11 @@ header {
   transform: translateX(-110%);
   transition: 0.3s ease-in;
 }
-.RestNav.active {
+.js-mobile-nav.is-open {
   /* display: flex; */
   transform: translateX(0%);
 }
-.RestNav a {
+.js-mobile-nav a {
   font-weight: 500;
   font-size: 20px;
   line-height: 100%;

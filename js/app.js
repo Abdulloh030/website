@@ -1,7 +1,7 @@
-let bars = document.querySelector(".bars")
+let bars = document.querySelector(".js-menu-toggle")
 
-let restNav = document.querySelector(".RestNav")
+let restNav = document.querySelector(".js-mobile-nav")
 
 bars.addEventListener("click", ()=> {
-    restNav.classList.toggle('active')
+    restNav.classList.toggle('is-open')
 })

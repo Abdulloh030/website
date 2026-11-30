@@ -1,26 +1,26 @@
 .hero {
   padding: 80px 0;
 }
-.hero-left {
+.hero__content {
   max-width: 500px;
   display: flex;
   flex-direction: column;
   gap: 30px;
   align-items: flex-start;
 }
-.hero-left h1 {
+.hero__content h1 {
   font-weight: 700;
   font-size: 44px;
   line-height: 60px;
   color: #21243d;
 }
-.hero-left p {
+.hero__content p {
   font-weight: 400;
   font-size: 16px;
   line-height: 28px;
   color: #21243d;
 }
-.hero-left button {
+.hero__content button {
   font-weight: 500;
   font-size: 20px;
   line-height: 100%;
@@ -32,28 +32,28 @@
   padding: 12px 24px;
   transition: 0.3s;
 }
-.hero-left button:hover {
+.hero__content button:hover {
   background: transparent;
   color: #ff6464;
 }
-.hero-right {
+.hero__visual {
   background-color: #edf7fa;
   width: 243px;
   height: 243px;
   border-radius: 50%;
 }
-.hero-right img {
+.hero__visual img {
   transform: translate(8px, -8px);
 }
 
 /* Recent posts == section */
 
-.recents {
+.recent-posts {
   padding: 32px 0;
   background-color: #edf7fa;
 }
 
-.recent-titels span {
+.recent-posts__header span {
   font-weight: 700;
   font-size: 22px;
   line-height: 100%;
@@ -61,28 +61,28 @@
   font-weight: 400;
 }
 
-.recent-titels a {
+.recent-posts__header a {
   color: #00a8cc;
   font-size: 16px;
 }
-.recent-cards {
+.recent-posts__list {
   margin-top: 24px;
   gap: 20px;
   justify-content: center;
 }
 
-.recent-card {
+.recent-posts__card {
   background-color: white;
   padding: 20px;
 }
-.recent-card h1 {
+.recent-posts__card h1 {
   font-weight: 700;
   font-size: 26px;
   line-height: 38px;
   color: #21243d;
 }
 
-h1.date {
+h1.post-meta {
   font-weight: 400;
   font-size: 18px;
   line-height: 24px;
@@ -90,11 +90,11 @@ h1.date {
   margin: 10px 0 !important;
 }
 
-.recent-card p {
+.recent-posts__card p {
   line-height: 1.5;
 }
 
-.recent-card a {
+.recent-posts__card a {
   font-weight: 400;
   font-size: 16px;
   line-height: 24px;
@@ -102,22 +102,22 @@ h1.date {
   text-decoration: none;
 }
 
-.future {
+.featured-work {
   margin: 32px 0;
 }
 
-.future-nav {
+.featured-work__heading {
   margin: 20px 0;
   font-size: 22yypx;
 }
 
-.future-card {
+.featured-work__item {
   align-items: flex-start !important;
   gap: 20px;
   margin: 20px 0;
 }
 
-h1.date span.c-c {
+h1.post-meta span.featured-work__year {
   background-color: #142850;
   padding: 3px 10px;
   color: #fff;
@@ -125,15 +125,15 @@ h1.date span.c-c {
   font-weight: 900;
 }
 
-h1.date span {
+h1.post-meta span {
   color: #8695a4;
   margin-right: 20px;
 }
 
-p.c-t {
+p.featured-work__description {
   font-size: 16px;
   color: #21243d;
 }
-.f-c-i {
+.featured-work__image {
   width: 248px;
 }
